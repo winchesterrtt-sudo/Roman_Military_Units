@@ -1,0 +1,44 @@
+Roman Military Units and Postings - searchable list of army postings
+Copyright (c) 2026 Mark Vickery
+
+This dataset (the list of postings, the data/ folder and the accompanying text
+files) is licensed under the Creative Commons Attribution-ShareAlike 4.0
+International licence (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+
+You may share and adapt it, including commercially, provided you give
+appropriate credit, indicate if changes were made, and distribute your
+contributions under the same licence.
+
+CHANGES MADE
+Postings were selected, merged, dated and annotated from the sources below by
+Mark Vickery. Units in the provinces were found by script in inscription
+data and grouped by unit and findspot. The data has been changed from the
+originals.
+
+SOURCES AND THEIR LICENCES
+- Latin Inscriptions in Space and Time (LIST) v1.2, by A. Kase,
+  P. Hermankova and A. Sobotkova, Social Dynamics in the Ancient
+  Mediterranean project, https://doi.org/10.5281/zenodo.10473706
+  Licence: CC BY 4.0. Built from the Epigraphik-Datenbank Clauss-Slaby (EDCS),
+  http://www.manfredclauss.de/ , and the Epigraphic Database Heidelberg (EDH),
+  https://edh.ub.uni-heidelberg.de/ (CC BY-SA 4.0).
+- Roman Inscriptions of Britain (RIB Online),
+  https://romaninscriptionsofbritain.org/ , created by Scott Vanderbilt with
+  Alex Mullen and others, funded by LatinNow (ERC). Licence: CC BY 4.0 for the
+  RIB texts. No photographs or images were used. The Vindolanda tablets
+  evidence comes from Tabulae Vindolandenses (print-edition material copyright
+  the Trustees of the British Museum).
+- Notitia Dignitatum, ed. Otto Seeck (1876), public domain; transcription
+  by Halstein Sjolie, as published online.
+- Ancient historians, as cited in each entry (Tacitus, Cassius Dio,
+  Suetonius, Strabo and others).
+- Modern works, as cited: Keppie, The Making of the Roman Army (1984) and
+  Legions and Veterans (2000); Le Bohec (ed.), Les legions de Rome sous le
+  Haut-Empire (2000); Jarrett, "Non-legionary troops in Roman Britain"
+  (Britannia 25, 1994); Holder, The Auxilia from Augustus to Trajan (1980);
+  Breeze and Dobson, Hadrian's Wall (2000); Starr (1993); Redde (1986).
+  These are cited for facts only; no text is reproduced.
+
+Map links on the page go to OpenStreetMap (c) OpenStreetMap contributors;
+no map data is included in this site.

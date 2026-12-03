@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roman Military Units and Postings</title>
+<meta name="description" content="A searchable list of over 1,000 postings of Roman army units: legions, auxiliary alae and cohorts, fleets and the late frontier garrisons of the Notitia Dignitatum, with places, dates, commanders and sources.">
+<style>
+:root{--ink:#222;--muted:#666;--line:#e2ded6;--bg:#fff;--head:#f5f2ec;--accent:#7a2e1f}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.4}
+h1{font-size:1.5em;margin:0 0 4px;color:var(--accent)}
+.intro{color:var(--muted);margin:0 0 14px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:10px}
+form .wide{grid-column:1/-1}
+label{font-size:.8em;color:var(--muted);display:block}
+input,select,button{width:100%;padding:8px 9px;font:inherit;border:1px solid #bbb;border-radius:4px;background:#fff}
+button{cursor:pointer;background:var(--accent);color:#fff;border-color:var(--accent)}
+button.alt{background:#fff;color:var(--accent)}
+button:disabled{opacity:.5;cursor:wait}
+.btns{display:flex;gap:8px;align-items:end}
+#state{color:var(--muted);margin:6px 0 10px;min-height:1.4em}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid var(--line)}
+th{background:var(--head);font-size:.85em;white-space:nowrap}
+tr.hit{cursor:pointer}
+tr.hit:hover,tr.hit.open{background:#faf7f1}
+.sub{color:var(--muted);font-size:.82em}
+.yr{white-space:nowrap}
+.src{font-size:.85em;max-width:260px}
+tr.det td{background:#fcfbf8}
+tr.det p{margin:4px 0}
+tr.det ul{margin:4px 0 4px 18px;padding:0}
+.lnk a{color:var(--accent)}
+.row2{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+#more,#csv{width:auto;padding:8px 18px;margin:0}
+footer{margin-top:24px;font-size:.8em;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+@media (max-width:640px){.src,th.src{display:none}}
+</style>
+</head>
+<body>
+<h1>Roman Military Units and Postings</h1>
+<p class="intro">Over 1,000 postings of Roman army units: legions, auxiliary cavalry (alae) and cohorts, irregular units, fleets and the late frontier garrisons of the <i>Notitia Dignitatum</i>. Search by unit, place, province, commander or officer, or filter by type, source area or date. Click a row for details, evidence and a map link.</p>
+<form id="form">
+  <div class="wide"><label for="q">Unit (any part, e.g. "legio xx", "tungrorum", "petriana")</label><input id="q" type="search" autocomplete="off"></div>
+  <div><label for="place">Place or province</label><input id="place" placeholder="e.g. vindolanda, dacia, carlisle"></div>
+  <div><label for="person">Commander or officer</label><input id="person" placeholder="e.g. agricola, prefect"></div>
+  <div><label for="type">Unit type</label><select id="type"><option value="">Any</option></select></div>
+  <div><label for="scope">Area / source group</label><select id="scope"><option value="">Any</option></select></div>
+  <div><label for="conf">Confidence</label><select id="conf"><option value="">Any</option><option>High</option><option>Medium</option></select></div>
+  <div><label for="from">Posted after (year)</label><input id="from" placeholder="e.g. 50 BC"></div>
+  <div><label for="to">Posted before (year)</label><input id="to" placeholder="e.g. AD 200"></div>
+  <div><label for="sort">Sort by</label><select id="sort"><option value="name">Unit name</option><option value="sy">Start year</option><option value="prov">Province</option><option value="file">List order</option></select></div>
+  <div class="btns"><button id="go" type="submit" disabled>Search</button><button id="clear" class="alt" type="button">Clear</button></div>
+</form>
+<div id="state">Loading...</div>
+<div class="wrap"><table><thead><tr><th>Unit</th><th>Type</th><th>Posting</th><th>Dates</th><th class="src">Evidence</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="row2"><button id="more" class="alt" type="button" hidden>Show more</button><button id="csv" class="alt" type="button" hidden>Download these results (CSV)</button></div>
+<footer>
+Compiled by computer from inscriptions, the <i>Notitia Dignitatum</i> and ancient and modern works; units found by script in inscriptions are matched by name and findspot and may contain errors. Dates are often the span of surviving evidence, not true arrival and departure dates (see the note under each date). Garrisons are missing for many forts and periods.<br>
+Inscription data: LIST v1.2 (Latin Inscriptions in Space and Time), by Ka&scaron;e, He&rcaron;m&aacute;nkov&aacute; and Sobotkov&aacute; (CC BY 4.0), built from the Epigraphik-Datenbank Clauss-Slaby and the Epigraphic Database Heidelberg (CC BY-SA 4.0). Britain: <a href="https://romaninscriptionsofbritain.org/" target="_blank" rel="noopener">Roman Inscriptions of Britain</a> (CC BY 4.0). Late units: <i>Notitia Dignitatum</i>, ed. Seeck (1876, public domain), transcription by H. Sj&oslash;lie. Also the ancient historians, Keppie, Le Bohec, Jarrett, Holder, Breeze and Dobson, Starr and Redde as cited in each entry. The data has been selected, merged and annotated from these sources and changed from the originals.<br>
+&copy; 2026 Mark Vickery. This list is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. See the LICENSE file for full details. Map links: &copy; OpenStreetMap contributors.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
