@@ -32,7 +32,7 @@
     d.cols.forEach((k, i) => C[k] = i);
     ROWS = d.rows;
     HAY = ROWS.map(r => ({
-      unit: ' ' + words([r[C.name], r[C.desig], r[C.descr], r[C.type]].join(' ')).join(' '),
+      unit: ' ' + words([r[C.name], r[C.ns], r[C.desig], r[C.descr], r[C.type]].join(' ')).join(' '),
       place: ' ' + words([r[C.loc], r[C.modern], r[C.prov]].join(' ')).join(' '),
       person: ' ' + words([r[C.cmd], r[C.off], r[C.oth]].join(' ')).join(' ')
     }));

@@ -36,3 +36,5 @@ dates. Many forts have no known garrison for long periods. Units found by
 script in inscriptions are matched by name and findspot and can contain errors.
 
 (c) 2026 Mark Vickery. CC BY-SA 4.0.
+
+Name_Search (04/12/2026): the list has a Name_Search column (all spellings and short forms of the unit name, place names and commanders). The search page reads it, so "coh 1 tungrorum", "Julia" or an old spelling finds the unit.

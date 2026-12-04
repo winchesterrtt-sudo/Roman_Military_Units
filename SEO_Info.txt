@@ -1,10 +1,10 @@
 SEO_Info.txt - Roman Military Units and Postings (index.html)
-Last_Updated: 03/12/2026 19:42
+Last_Updated: 04/12/2026 02:17
 
 Page title: Roman Military Units and Postings - searchable list of Roman army units
 Meta description: Search over 1,000 postings of Roman army units: legions, auxiliary alae and cohorts, fleets and the late frontier garrisons of the Notitia Dignitatum, with places, dates, commanders and sources.
 Heading (h1): Roman Military Units and Postings
-Suggested Squarespace page address (Mark to confirm): https://www.winchesterrtt.com/roman-military-units
+Squarespace page address (confirmed by Mark 04/12/2026): https://www.winchesterrtt.com/roman-military-units
 GitHub Pages address (once published): https://winchesterrtt-sudo.github.io/Roman_Military_Units/
 Keywords: Roman army, Roman legions, auxiliary units, ala, cohors, Notitia Dignitatum, Roman fleets, Roman forts, Roman Britain garrisons
 
