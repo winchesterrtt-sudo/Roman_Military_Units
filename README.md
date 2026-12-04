@@ -11,8 +11,8 @@ The project is by Mark Vickery. It is a companion to *People of the Roman World*
 - **Unit:** any part of the name, in any spelling (Iulia and Julia, Uala and Vala).
 - **Place or province:** the ancient posting name, the modern place and the province.
 - **Commander or officer:** the commanders and officers named for the unit at that posting.
-- **Filters:** unit type, area or source group, confidence, and a date range (undated postings are hidden while a date is set).
-- **Details:** click a row for the notes, unit size, commanders, officers, evidence, sources and a map link. **Download these results (CSV)** saves the current search.
+- **Filters:** designation (legion, ala, cohort, classis...), unit type (infantry, cavalry, naval, mixed), citizenship status, area or source group, confidence, and a date range (undated postings are hidden while a date is set).
+- **Details:** click a row for the notes, unit size, commanders, officers, evidence, sources and a map link.
 
 ## Where the postings come from
 

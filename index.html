@@ -34,19 +34,22 @@ tr.det p{margin:4px 0}
 tr.det ul{margin:4px 0 4px 18px;padding:0}
 .lnk a{color:var(--accent)}
 .row2{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
-#more,#csv{width:auto;padding:8px 18px;margin:0}
+#more{width:auto;padding:8px 18px;margin:0}
 footer{margin-top:24px;font-size:.8em;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
 @media (max-width:640px){.src,th.src{display:none}}
 </style>
 </head>
 <body>
 <h1>Roman Military Units and Postings</h1>
-<p class="intro">Over 1,000 postings of Roman army units: legions, auxiliary cavalry (alae) and cohorts, irregular units, fleets and the late frontier garrisons of the <i>Notitia Dignitatum</i>. Search by unit, place, province, commander or officer, or filter by type, source area or date. Click a row for details, evidence and a map link.</p>
+<p class="intro">Over 1,000 postings of Roman army units: legions, auxiliary cavalry (alae) and cohorts, irregular units, fleets and the late frontier garrisons of the <i>Notitia Dignitatum</i>. Search by unit, place, province, commander or officer, or filter by designation (legion, ala, cohort, classis...), type (infantry, cavalry, naval, mixed), source area or date. Click a row for details, evidence and a map link.</p>
 <form id="form">
   <div class="wide"><label for="q">Unit (any part, e.g. "legio xx", "tungrorum", "petriana")</label><input id="q" type="search" autocomplete="off"></div>
   <div><label for="place">Place or province</label><input id="place" placeholder="e.g. vindolanda, dacia, carlisle"></div>
   <div><label for="person">Commander or officer</label><input id="person" placeholder="e.g. agricola, prefect"></div>
-  <div><label for="type">Unit type</label><select id="type"><option value="">Any</option></select></div>
+  <div><label for="desig">Designation (structure)</label><select id="desig"><option value="">Any</option></select></div>
+  <div><label for="sub">Subtype (size class)</label><select id="sub"><option value="">Any</option></select></div>
+  <div><label for="type">Unit type (arm)</label><select id="type"><option value="">Any</option></select></div>
+  <div><label for="cit">Citizenship status</label><select id="cit"><option value="">Any</option></select></div>
   <div><label for="scope">Area / source group</label><select id="scope"><option value="">Any</option></select></div>
   <div><label for="conf">Confidence</label><select id="conf"><option value="">Any</option><option>High</option><option>Medium</option></select></div>
   <div><label for="from">Posted after (year)</label><input id="from" placeholder="e.g. 50 BC"></div>
@@ -55,8 +58,8 @@ footer{margin-top:24px;font-size:.8em;color:var(--muted);border-top:1px solid va
   <div class="btns"><button id="go" type="submit" disabled>Search</button><button id="clear" class="alt" type="button">Clear</button></div>
 </form>
 <div id="state">Loading...</div>
-<div class="wrap"><table><thead><tr><th>Unit</th><th>Type</th><th>Posting</th><th>Dates</th><th class="src">Evidence</th></tr></thead><tbody id="rows"></tbody></table></div>
-<div class="row2"><button id="more" class="alt" type="button" hidden>Show more</button><button id="csv" class="alt" type="button" hidden>Download these results (CSV)</button></div>
+<div class="wrap"><table><thead><tr><th>Unit</th><th>Designation</th><th>Type</th><th>Posting</th><th>Dates</th><th class="src">Evidence</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="row2"><button id="more" class="alt" type="button" hidden>Show more</button></div>
 <footer>
 Compiled by computer from inscriptions, the <i>Notitia Dignitatum</i> and ancient and modern works; units found by script in inscriptions are matched by name and findspot and may contain errors. Dates are often the span of surviving evidence, not true arrival and departure dates (see the note under each date). Garrisons are missing for many forts and periods.<br>
 Inscription data: LIST v1.2 (Latin Inscriptions in Space and Time), by Ka&scaron;e, He&rcaron;m&aacute;nkov&aacute; and Sobotkov&aacute; (CC BY 4.0), built from the Epigraphik-Datenbank Clauss-Slaby and the Epigraphic Database Heidelberg (CC BY-SA 4.0). Britain: <a href="https://romaninscriptionsofbritain.org/" target="_blank" rel="noopener">Roman Inscriptions of Britain</a> (CC BY 4.0). Late units: <i>Notitia Dignitatum</i>, ed. Seeck (1876, public domain), transcription by H. Sj&oslash;lie. Also the ancient historians, Keppie, Le Bohec, Jarrett, Holder, Breeze and Dobson, Starr and Redde as cited in each entry. The data has been selected, merged and annotated from these sources and changed from the originals.<br>

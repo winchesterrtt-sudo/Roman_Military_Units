@@ -13,9 +13,9 @@ HOW TO SEARCH
 - Unit: any part of the name, in any spelling (Iulia or Julia).
 - Place or province: the ancient posting name, the modern place, the province.
 - Commander or officer: names given for the unit at that posting.
-- Filters: unit type, area or source group, confidence, date range.
+- Filters: designation (legion, ala, cohort, classis...), unit type (infantry, cavalry, naval, mixed), citizenship status, area or source group, confidence, date range.
 - Click a row for notes, unit size, commanders, officers, evidence, sources and
-  a map link. "Download these results (CSV)" saves the current search.
+  a map link.
 
 FILES
 - index.html and app.js: the page. It has no server and no database.
