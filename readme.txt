@@ -1,6 +1,14 @@
 ROMAN MILITARY UNITS AND POSTINGS
 =================================
 
+Live page: https://www.winchesterrtt.com/roman-military-units
+More Roman research tools:
+  People of the Roman World: https://www.winchesterrtt.com/roman-names
+  Roman History Timeline: https://www.winchesterrtt.com/roman-history-timeline
+  Roman Gods and Cults: https://www.winchesterrtt.com/roman-gods
+  Roman Offices, Ranks and Priesthoods: https://www.winchesterrtt.com/roman-offices
+Winchester Rogue Traders: https://www.winchesterrtt.com/
+
 A searchable list of over 1,000 postings of Roman army units: legions from
 Augustus to about AD 400, legions on named campaigns, every unit known in
 Roman Britain, auxiliary alae and cohorts in the other provinces, the fleets,
