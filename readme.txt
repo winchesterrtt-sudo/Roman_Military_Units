@@ -15,7 +15,7 @@ Roman Britain, auxiliary alae and cohorts in the other provinces, the fleets,
 and the late frontier garrisons of the Notitia Dignitatum.
 
 It is a companion to "People of the Roman World", Mark Vickery's list of over
-280,000 people from the Roman world.
+308,000 people from the Roman world.
 
 HOW TO SEARCH
 - Unit: any part of the name, in any spelling (Iulia or Julia).

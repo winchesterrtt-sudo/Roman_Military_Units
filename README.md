@@ -22,7 +22,7 @@ The project is by Mark Vickery. It is a companion to *People of the Roman World*
 |---|---|
 | Legions, empire-wide, and legions on named campaigns (Britain's legions are counted under Britain) | 77 |
 | Britain: legions, alae, cohorts, irregular units, the fleet and the late garrison | 90 |
-| Auxiliary units in the other provinces, found by script in the LIST inscription data | 356 |
+| Auxiliary units in the other provinces, found in the LIST inscription data | 356 |
 | Late Roman frontier garrisons, from the *Notitia Dignitatum* | 503 |
 | Fleets and the Praetorian Guard at Rome | 20 |
 
