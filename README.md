@@ -4,7 +4,7 @@
 
 A searchable list of **over 1,000 postings of Roman army units**: the legions from Augustus to about AD 400, legions on named campaigns, every unit known in Roman Britain, auxiliary alae and cohorts in the other provinces, the fleets, and the late frontier garrisons of the *Notitia Dignitatum*.
 
-The project is by Mark Vickery. It is a companion to *People of the Roman World*, his list of over 280,000 people from the Roman world.
+The project is Vickery. It is a companion to *People of the Roman World*, his list of over 280,000 people from the Roman world.
 
 **Search it:** https://winchesterrtt-sudo.github.io/Roman_Military_Units/ (once published; see the upload steps below)
 
